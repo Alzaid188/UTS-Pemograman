@@ -79,7 +79,7 @@ ul li{
 	transition: background 0.5s ease-in-out;
 }
 .button:hover{
-	background:rgb(0, 0, 0);
+	background:black;
 	color: white; 
 
 }
@@ -106,7 +106,7 @@ figcaption{
 }
 
 .blue{
-	background-color: #B52B24;
+	background-color: #D12D26;
     color: white;
 }
 
